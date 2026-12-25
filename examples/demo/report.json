@@ -1,0 +1,277 @@
+{
+  "summary": {
+    "mode": "demo",
+    "pages": 4,
+    "page_states": {
+      "checked": 3,
+      "needs_review": 1
+    },
+    "declaration_issues": 3,
+    "relations": {
+      "reciprocal": 5,
+      "missing_reciprocal": 2,
+      "needs_review": 3
+    }
+  },
+  "pages": [
+    {
+      "url": "https://docs.example.test/en/guide",
+      "captured_at": "2026-12-25T00:00:00Z",
+      "status": "completed",
+      "success": true,
+      "http_status": 200,
+      "truncated": false,
+      "task_id": null,
+      "observation": 1,
+      "accepted": true,
+      "expected_language": "en",
+      "page_state": "checked",
+      "declarations": [
+        {
+          "line": 1,
+          "language": "en",
+          "href": "https://docs.example.test/en/guide",
+          "in_head": true,
+          "duplicate_attributes": false
+        },
+        {
+          "line": 1,
+          "language": "fr",
+          "href": "https://docs.example.test/fr/guide",
+          "in_head": true,
+          "duplicate_attributes": false
+        },
+        {
+          "line": 1,
+          "language": "de",
+          "href": "https://docs.example.test/de/guide",
+          "in_head": true,
+          "duplicate_attributes": false
+        },
+        {
+          "line": 1,
+          "language": "es",
+          "href": "https://docs.example.test/es/guide",
+          "in_head": true,
+          "duplicate_attributes": false
+        }
+      ],
+      "eligible": {
+        "en": "https://docs.example.test/en/guide",
+        "fr": "https://docs.example.test/fr/guide",
+        "de": "https://docs.example.test/de/guide",
+        "es": "https://docs.example.test/es/guide"
+      },
+      "issues": []
+    },
+    {
+      "url": "https://docs.example.test/fr/guide",
+      "captured_at": "2026-12-25T00:00:00Z",
+      "status": "completed",
+      "success": true,
+      "http_status": 200,
+      "truncated": false,
+      "task_id": null,
+      "observation": 2,
+      "accepted": true,
+      "expected_language": "fr",
+      "page_state": "checked",
+      "declarations": [
+        {
+          "line": 1,
+          "language": "fr",
+          "href": "https://docs.example.test/fr/guide",
+          "in_head": true,
+          "duplicate_attributes": false
+        },
+        {
+          "line": 1,
+          "language": "de",
+          "href": "https://docs.example.test/de/guide",
+          "in_head": true,
+          "duplicate_attributes": false
+        },
+        {
+          "line": 1,
+          "language": "es",
+          "href": "https://docs.example.test/es/guide",
+          "in_head": true,
+          "duplicate_attributes": false
+        }
+      ],
+      "eligible": {
+        "fr": "https://docs.example.test/fr/guide",
+        "de": "https://docs.example.test/de/guide",
+        "es": "https://docs.example.test/es/guide"
+      },
+      "issues": [
+        {
+          "reason": "missing_or_ambiguous_expected_variant",
+          "language": "en",
+          "target": "https://docs.example.test/en/guide"
+        }
+      ]
+    },
+    {
+      "url": "https://docs.example.test/de/guide",
+      "captured_at": "2026-12-25T00:00:00Z",
+      "status": "completed",
+      "success": true,
+      "http_status": 200,
+      "truncated": false,
+      "task_id": null,
+      "observation": 3,
+      "accepted": true,
+      "expected_language": "de",
+      "page_state": "checked",
+      "declarations": [
+        {
+          "line": 1,
+          "language": "en",
+          "href": "https://docs.example.test/en/guide",
+          "in_head": true,
+          "duplicate_attributes": false
+        },
+        {
+          "line": 1,
+          "language": "fr",
+          "href": "https://docs.example.test/fr/guide",
+          "in_head": true,
+          "duplicate_attributes": false
+        },
+        {
+          "line": 1,
+          "language": "de",
+          "href": "https://docs.example.test/de/guide",
+          "in_head": true,
+          "duplicate_attributes": false
+        },
+        {
+          "line": 1,
+          "language": "es",
+          "href": "https://docs.example.test/es/guide",
+          "in_head": true,
+          "duplicate_attributes": false
+        },
+        {
+          "line": 1,
+          "language": "fr",
+          "href": "https://docs.example.test/fr/other",
+          "in_head": true,
+          "duplicate_attributes": false
+        }
+      ],
+      "eligible": {
+        "en": "https://docs.example.test/en/guide",
+        "de": "https://docs.example.test/de/guide",
+        "es": "https://docs.example.test/es/guide"
+      },
+      "issues": [
+        {
+          "reason": "duplicate_or_conflicting_language",
+          "language": "fr",
+          "targets": [
+            "https://docs.example.test/fr/guide",
+            "https://docs.example.test/fr/other"
+          ]
+        },
+        {
+          "reason": "missing_or_ambiguous_expected_variant",
+          "language": "fr",
+          "target": "https://docs.example.test/fr/guide"
+        }
+      ]
+    },
+    {
+      "url": "https://docs.example.test/es/guide",
+      "captured_at": "2026-12-25T00:00:00Z",
+      "status": "failed",
+      "success": false,
+      "http_status": 503,
+      "truncated": false,
+      "task_id": null,
+      "observation": 4,
+      "accepted": false,
+      "reason": "unobserved_or_unaccepted_source",
+      "expected_language": "es",
+      "page_state": "needs_review",
+      "declarations": [],
+      "eligible": {},
+      "issues": []
+    }
+  ],
+  "relations": [
+    {
+      "source": "https://docs.example.test/en/guide",
+      "language": "en",
+      "target": "https://docs.example.test/en/guide",
+      "state": "reciprocal",
+      "reason": null
+    },
+    {
+      "source": "https://docs.example.test/en/guide",
+      "language": "fr",
+      "target": "https://docs.example.test/fr/guide",
+      "state": "missing_reciprocal",
+      "reason": "return_pair_not_uniquely_observed"
+    },
+    {
+      "source": "https://docs.example.test/en/guide",
+      "language": "de",
+      "target": "https://docs.example.test/de/guide",
+      "state": "reciprocal",
+      "reason": null
+    },
+    {
+      "source": "https://docs.example.test/en/guide",
+      "language": "es",
+      "target": "https://docs.example.test/es/guide",
+      "state": "needs_review",
+      "reason": "target_unobserved_or_unaccepted"
+    },
+    {
+      "source": "https://docs.example.test/fr/guide",
+      "language": "fr",
+      "target": "https://docs.example.test/fr/guide",
+      "state": "reciprocal",
+      "reason": null
+    },
+    {
+      "source": "https://docs.example.test/fr/guide",
+      "language": "de",
+      "target": "https://docs.example.test/de/guide",
+      "state": "missing_reciprocal",
+      "reason": "return_pair_not_uniquely_observed"
+    },
+    {
+      "source": "https://docs.example.test/fr/guide",
+      "language": "es",
+      "target": "https://docs.example.test/es/guide",
+      "state": "needs_review",
+      "reason": "target_unobserved_or_unaccepted"
+    },
+    {
+      "source": "https://docs.example.test/de/guide",
+      "language": "en",
+      "target": "https://docs.example.test/en/guide",
+      "state": "reciprocal",
+      "reason": null
+    },
+    {
+      "source": "https://docs.example.test/de/guide",
+      "language": "de",
+      "target": "https://docs.example.test/de/guide",
+      "state": "reciprocal",
+      "reason": null
+    },
+    {
+      "source": "https://docs.example.test/de/guide",
+      "language": "es",
+      "target": "https://docs.example.test/es/guide",
+      "state": "needs_review",
+      "reason": "target_unobserved_or_unaccepted"
+    }
+  ],
+  "extra_source_urls": [],
+  "scope": "Literal HTML head declarations within supplied group. Tag shape only; no registry validation, language detection, HTTP-Link/sitemap comparison, indexing or ranking guarantee."
+}

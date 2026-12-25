@@ -1,0 +1,20 @@
+{
+  "pages": [
+    {
+      "url": "https://docs.example.test/en/guide",
+      "language": "en"
+    },
+    {
+      "url": "https://docs.example.test/fr/guide",
+      "language": "fr"
+    },
+    {
+      "url": "https://docs.example.test/de/guide",
+      "language": "de"
+    },
+    {
+      "url": "https://docs.example.test/es/guide",
+      "language": "es"
+    }
+  ]
+}

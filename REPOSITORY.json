@@ -1,0 +1,10 @@
+{
+  "name": "hreflang-reciprocity-audit",
+  "description": "Inspect HTML hreflang declarations with self-reference, duplicate and reciprocal-link checks, retaining unobserved targets for review.",
+  "topics": [
+    "python",
+    "documentation",
+    "web-scraping",
+    "data-quality"
+  ]
+}

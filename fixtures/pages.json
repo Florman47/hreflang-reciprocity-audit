@@ -1,0 +1,44 @@
+{
+  "mode": "demo",
+  "pages": [
+    {
+      "captured_at": "2026-12-25T00:00:00Z",
+      "status": "completed",
+      "success": true,
+      "http_status": 200,
+      "truncated": false,
+      "url": "https://docs.example.test/en/guide",
+      "path": "en.html",
+      "format": "html"
+    },
+    {
+      "captured_at": "2026-12-25T00:00:00Z",
+      "status": "completed",
+      "success": true,
+      "http_status": 200,
+      "truncated": false,
+      "url": "https://docs.example.test/fr/guide",
+      "path": "fr.html",
+      "format": "html"
+    },
+    {
+      "captured_at": "2026-12-25T00:00:00Z",
+      "status": "completed",
+      "success": true,
+      "http_status": 200,
+      "truncated": false,
+      "url": "https://docs.example.test/de/guide",
+      "path": "de.html",
+      "format": "html"
+    },
+    {
+      "captured_at": "2026-12-25T00:00:00Z",
+      "status": "failed",
+      "success": false,
+      "http_status": 503,
+      "truncated": false,
+      "url": "https://docs.example.test/es/guide",
+      "format": "html"
+    }
+  ]
+}
